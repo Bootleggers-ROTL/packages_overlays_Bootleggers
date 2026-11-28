@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme Stub Preset definitions -->
+
+    <!-- Sample theme, all resources should end with
+        the color bundle name.
+        These should be defined in their respective
+        files -like strings.xml, colors.xml- but
+        we don't do that here. -->
+
+    <!-- Values for the default theme -->
+    <string name="default_color_name">Classic</string>
+    <string name="bundle_name_default" translatable="false">@string/default_color_name</string>
+    <string name="color_style_default" translatable="false">EXPRESSIVE</string>
+    <color name="color_primary_default">#81A0F4</color>
+    <color name="color_secondary_default">#81A0F4</color>
+</resources>
