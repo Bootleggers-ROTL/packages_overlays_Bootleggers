@@ -14,4 +14,31 @@
     <string name="color_style_default" translatable="false">EXPRESSIVE</string>
     <color name="color_primary_default">#81A0F4</color>
     <color name="color_secondary_default">#81A0F4</color>
+
+    <!-- Values for the placeholder theme -->
+    <string name="bundle_name_christmastest" translatable="false">Jolly</string>
+    <string name="color_style_christmastest" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_christmastest" translatable="false">LIGHT</string>
+    <string name="pure_color_tertiary_pure_christmastest" translatable="false">INHERIT</string>
+    <color name="color_primary_christmastest">#165B33</color>
+    <color name="color_secondary_christmastest">#165B33</color>
+    <color name="pure_color_tertiary_seed_christmastest">#B22222</color>
+
+    <!-- Values for the ember theme -->
+    <string name="bundle_name_ember" translatable="false">Ember</string>
+    <string name="color_style_ember" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_ember" translatable="false">BOTH</string>
+    <string name="pure_color_tertiary_pure_ember" translatable="false">INHERIT</string>
+    <color name="color_primary_ember">#8A101E</color>
+    <color name="color_secondary_ember">#8A101E</color>
+    <color name="pure_color_tertiary_seed_ember">#8030AC</color>
+
+    <!-- Values for the default theme -->
+    <string name="bundle_name_sakura" translatable="false">sakura</string>
+    <string name="color_style_sakura" translatable="false">PURE_COLOR</string>
+    <string name="pure_color_pure_sakura" translatable="false">DARK</string>
+    <string name="pure_color_tertiary_pure_sakura" translatable="false">INHERIT</string>
+    <color name="color_primary_sakura">#FBD3E9</color>
+    <color name="color_secondary_sakura">#FBD3E9</color>
+    <color name="pure_color_tertiary_seed_sakura">#BB377D</color>
 </resources>
