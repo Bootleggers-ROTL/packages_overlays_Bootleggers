@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+  <color name="uistyle_color_dark">#000000</color>
+  <!-- Esto esta puesto asi porqu es dark -->
+  <integer name="uistyle_color_profile">2</integer>
+
+<!-- Capa extra de SurfaceEffect (usada si SceneContainerFlag / panelWithSE0 está activo) -->
+    <color name="customColorSurfaceEffect0">#00000000</color>
+
+    <!-- Capas del panel con blur activo: control total desde shade_panel_fg -->
+    <color name="shade_panel_fg">@*android:color/system_neutral1_900</color>
+    <color name="shade_panel_bg">#00000000</color>
+    <color name="shade_panel_scrim">#00000000</color>
+
+    <!-- Panel sin blur (modo ahorro de batería o blur desactivado) -->
+    <color name="shade_panel_fallback">@*android:color/system_neutral1_900</color>
+
+</resources>
